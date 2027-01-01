@@ -56,7 +56,7 @@ function instagram(locale) {
 export function SiteShell({ locale, current, pageId = 'home', html }) {
   const t = UI[locale];
   const links = hrefs(locale, pageId);
-  const startCall = locale === 'en' ? links.start : `${links.start}?goal=call`;
+  const startCall = locale === 'en' ? links.start : `${links.start}?goal=review`;
   const nav = NAV_IDS.map((key) => ({ key, href: links[key], label: t[key] }));
   const here = (key) => (current === key ? 'page' : undefined);
   return (
